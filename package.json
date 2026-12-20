@@ -23,7 +23,7 @@
     "refresh:transit": "node scripts/refresh-transit-destinations.mjs"
   },
   "dependencies": {
-    "d3-geo": "^3.1.1",
+    "d3-geo": "^3.1.2",
     "next": "^16.4.5",
     "react": "^19.1.0",
     "react-dom": "^19.3.0",
