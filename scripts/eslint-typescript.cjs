@@ -1,6 +1,6 @@
-// typescript-eslint still loads the TypeScript 6 compiler API. TypeScript 7
-// publishes that API as @typescript/typescript6, while the `typescript`
-// package is the native 7 compiler. Point those requires at the API package.
+// typescript-eslint still loads the TypeScript 6 compiler API. The `typescript`
+// package is aliased to @typescript/typescript6, and TypeScript 7 is installed
+// separately as @typescript/native. Point those requires at the API package.
 /* eslint-disable @typescript-eslint/no-require-imports */
 const Module = require("node:module");
 const path = require("node:path");
