@@ -36,10 +36,11 @@
     "@types/node": "^26.6.3",
     "@types/react": "^19.2.18",
     "@types/react-dom": "^19.3.0",
+    "@typescript/native": "npm:typescript@^7.1.2",
     "@typescript/typescript6": "^6.0.2",
     "eslint": "^10.14.0",
-    "eslint-config-next": "^16.4.6",
-    "typescript": "^7.0.2",
+    "eslint-config-next": "^16.5.3",
+    "typescript": "npm:@typescript/typescript6@^6.0.2",
     "wrangler": "^4.177.0"
   },
   "overrides": {
